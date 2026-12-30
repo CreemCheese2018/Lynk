@@ -1,0 +1,13 @@
+
+[오류내용]
+git.exe clone --progress -v -- "git@github.com:CreemCheese2018/Lynk.git" "C:\Source\Test\20261231\Lynk"
+Cloning into 'C:\Source\Test\20261231\Lynk'...
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+
+git did not exit cleanly (exit code 128)
+에러가 발생했습니다!! (1578 ms @ 2026-12-31 오전 3:54:27)
